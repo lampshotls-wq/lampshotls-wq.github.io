@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad · YouTube Channel Strategist</title>
+<style>
+/* VOICE: formal, sobrio; un documento legal breve.
+   IDEA: memorándum impreso, negro sobre blanco.
+   PICTURE: la tabla de datos y plazos es la pieza central.
+   COLOUR and TYPE: tinta y blanco, un acento rojo fino; Source Serif 4 + Inter.
+   LAYOUT: una columna de 70 caracteres, tabla a todo el ancho de la columna. */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Source+Serif+4:wght@600&display=swap');
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111416);--ink:light-dark(#151515,#e8e8e6);--mute:light-dark(#555,#a8a8a4);--rule:light-dark(#d9d9d6,#2c3034);--acc:#c8102e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+main{max-width:760px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,16px)}
+h1{font:600 clamp(30px,5vw,44px)/1.08 'Source Serif 4',Georgia,serif;margin:0 0 8px;text-wrap:balance;border-top:4px solid var(--acc);padding-top:18px}
+h2{font:600 22px/1.2 'Source Serif 4',Georgia,serif;margin:36px 0 10px}
+.meta{color:var(--mute);font-size:14px;margin:0 0 24px}
+p,li{max-width:70ch}
+a{color:inherit;text-decoration-color:var(--acc);text-underline-offset:3px;overflow-wrap:anywhere}
+table{width:100%;border-collapse:collapse;font-size:15px;margin-top:8px}
+th,td{text-align:left;vertical-align:top;padding:10px 8px;border-bottom:1px solid var(--rule)}
+th{font-weight:600;font-size:14px;border-bottom:2px solid var(--ink)}
+ul{padding-left:20px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<main>
+<nav class="meta"><a href="./">Inicio</a> · <a href="privacidad.html">Política de privacidad</a> · <a href="condiciones.html">Condiciones del servicio</a></nav>
+<h1>Política de privacidad de YouTube Channel Strategist</h1>
+<p class="meta">Versión 2 · 6 de diciembre de 2026</p>
+
+<p>YouTube Channel Strategist es una herramienta interna de análisis estratégico de canales de YouTube. Su único usuario actual es su propietario, el titular de la cuenta de Google que creó su cliente de API; en el futuro podrá usarla su equipo, cada persona con su propia cuenta. No es un servicio público, no muestra anuncios y no usa cookies ni contenido de terceros.</p>
+
+<h2>Uso de YouTube API Services</h2>
+<p>Esta herramienta usa YouTube API Services (YouTube Data API, YouTube Analytics API y YouTube Reporting API). Al usarla aceptas los <a href="https://www.youtube.com/t/terms">Términos de servicio de YouTube</a>. Consulta también la <a href="https://www.google.com/policies/privacy">Política de privacidad de Google</a>.</p>
+
+<h2>Qué datos se obtienen, dónde se procesan y cuánto se conservan</h2>
+<table class="stack">
+<thead><tr><th>Datos</th><th>Uso</th><th>En el equipo del usuario</th><th>En Anthropic</th></tr></thead>
+<tbody>
+<tr><td>Datos públicos de vídeos y canales: títulos, fechas, duración, vistas, suscriptores y miniaturas</td><td>Análisis competitivo y editorial</td><td>Como máximo 25 días, con borrado automático. Las miniaturas se borran al terminar cada análisis y nunca se modifican.</td><td>Solo lo que el asistente lee al obtenerlos</td></tr>
+<tr><td>Estadísticas agregadas de los canales del usuario: vistas, tiempo, retención, tráfico, audiencia agregada, impresiones y CTR (solo lectura, con autorización OAuth)</td><td>Diagnóstico y evaluación de decisiones del canal</td><td>Mientras la autorización siga vigente. Se comprueba al consultar y en cada ciclo de retención; si no puede comprobarse en 25 días, se borran.</td><td>Los resúmenes y tablas que el asistente lee</td></tr>
+<tr><td>Token de autorización de Google</td><td>Consultar sin pedir permiso cada vez</td><td>Cifrado con la protección de datos de Windows hasta que se revoca</td><td>Nunca</td></tr>
+<tr><td>Transcripciones locales de las sesiones del asistente</td><td>Continuidad del trabajo</td><td>Se borran a los 25 días</td><td>Según su política (abajo)</td></tr>
+</tbody>
+</table>
+<p>No se obtienen datos personales de espectadores: YouTube solo ofrece estadísticas agregadas. Los datos no se venden ni se usan para publicidad.</p>
+
+<h2>Procesamiento por el asistente de IA (Anthropic)</h2>
+<p>El análisis se hace con Claude Code, un asistente de IA de Anthropic. El usuario lo aprueba expresamente como su agente al aceptar esta política. Claude Code se ejecuta en el equipo, pero envía a los servidores de Anthropic, cifrado en tránsito, el contenido de la conversación: las instrucciones, sus respuestas y lo que lee de los archivos y de los resultados de los comandos. Por tanto, los datos de la API que el asistente lee salen del equipo hacia Anthropic. Según la documentación de Anthropic, consultada el 6 de diciembre de 2026:</p>
+<ul>
+<li>En las cuentas de consumo (Free, Pro y Max), con el ajuste de entrenamiento de modelos desactivado, Anthropic conserva los datos 30 días. Con el ajuste activado, los conserva hasta 5 años y los usa para entrenar modelos. <strong>Esta herramienta exige tenerlo desactivado.</strong></li>
+<li>Excepciones de Anthropic: conserva el contenido marcado por sus sistemas de seguridad (entradas y salidas hasta 2 años, puntuaciones de clasificación hasta 7 años) y lo que exija la ley. Los informes de error y opiniones enviados voluntariamente se conservan 5 años; están desactivados en este proyecto.</li>
+<li>Consulta la <a href="https://www.anthropic.com/legal/privacy">política de privacidad de Anthropic</a>.</li>
+</ul>
+<p>Para reducir lo que llega a Anthropic, el asistente no puede leer los archivos de datos públicos guardados: solo ve lo que muestra cada consulta en el momento de obtenerla. Lee las estadísticas del canal solo en la medida que exige cada análisis. Las claves y los tokens nunca se le muestran.</p>
+<p>Fuera de Google, proveedor de las API, y de Anthropic, que procesa el análisis por cuenta del usuario, no se comparten datos con nadie.</p>
+
+<h2>Cómo revocar el acceso y borrar los datos</h2>
+<ul>
+<li>Revoca el acceso en cualquier momento desde la configuración de seguridad de tu cuenta de Google: <a href="https://security.google.com/settings/security/permissions">security.google.com/settings/security/permissions</a>. También puedes revocarlo desde la propia herramienta, que borra en el acto los datos de la API de ese canal.</li>
+<li>Puedes pedir el borrado de tus datos en cualquier momento. Se atiende en un máximo de 7 días. Los datos ya enviados a Anthropic siguen sus plazos.</li>
+</ul>
+
+<h2>Contacto</h2>
+<p>El responsable es el propietario de la herramienta, titular de la cuenta de Google que creó su cliente de API. Cada miembro del equipo usa su propia cuenta y responde de sus autorizaciones.</p>
+
+<h2>Cambios</h2>
+<p>Cada cambio se publica en esta página con una versión nueva y obliga a aceptar la política de nuevo.</p>
+</main>
+</body>
+</html>
