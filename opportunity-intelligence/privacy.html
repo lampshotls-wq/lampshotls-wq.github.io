@@ -10,7 +10,7 @@
 <main>
 <nav class="meta"><a href="./">Home</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></nav>
 <h1>Privacy Policy</h1>
-<p class="meta">Version 1 · 10 December 2026</p>
+<p class="meta">Version 3 · 10 December 2026</p>
 <p>Opportunity Intelligence is an internal market-research tool run by its owner on the owner's own computer. It has no external users, accounts, ads, cookies or analytics.</p>
 
 <h2>YouTube API Services</h2>
@@ -21,7 +21,11 @@
 <li>Only <strong>public</strong> data from the YouTube Data API v3, with an API key: video and channel metadata (titles, descriptions, publication dates, duration, country) and public statistics (views, likes, comment counts, subscribers, video counts).</li>
 <li>We do not use OAuth and do not access any private, personal or account data. We do not request comments or information about viewers.</li>
 <li>We do not sell or share this data, and we do not use it for advertising or to train any model.</li>
+<li>Non-YouTube sources (such as Wikimedia page views) are used separately and labelled with their origin; they are never merged with YouTube data into datasets or metrics.</li>
 </ul>
+
+<h2>Creators' names</h2>
+<p>Channel names and other public creator details returned by the API can identify a person, so we treat them as personal data. They are used only for this market research, never to profile or contact anyone, and follow the 30-day rule below. Any creator can ask for their data to be deleted (see the last section).</p>
 
 <h2>How long we keep it</h2>
 <table>
@@ -32,11 +36,15 @@
 <tr><td>Derived metrics (like rate, views per day, views relative to the channel's median)</td><td>Not calculated on YouTube data (synthetic test data only)</td><td>Up to 36 calendar months, always labelled as independently calculated</td></tr>
 </tbody>
 </table>
-<p>Every record carries its retrieval date and expiry date. Data is stored only on the owner's computer, outside version control. Expired records are deleted automatically every time the tool runs and by a daily cleanup task.</p>
-<p>Research notes may keep the IDs or public URLs of individual videos and channels as references, without statistics or metadata.</p>
+<p>Every record carries its retrieval date and expiry date. Retrieved data is stored on the owner's computer, outside version control. Expired records are deleted automatically every time the tool runs and by a daily cleanup task, which runs only while the computer is on.</p>
+<p>The owner's research notes, kept in a private local Git repository, contain no video or channel IDs or URLs obtained from the API: on 10 December 2026 these were replaced with irreversible pseudonyms, also in the repository's history, and an automated check prevents adding them again.</p>
+<p><strong>Exception we are disclosing:</strong></p>
+<ul>
+<li><strong>Copies held by Anthropic</strong> of data read before 6 December 2026 (next section): we cannot delete them ourselves.</li>
+</ul>
 
 <h2>AI assistant (Anthropic Claude)</h2>
-<p>The owner uses Claude Code, an AI assistant from Anthropic, to plan research and write reports. Anything Claude reads is sent to Anthropic's servers. Since 6 December 2026 the tool's code blocks Claude from reading data obtained through YouTube API Services, because Anthropic's retention period for that data has not been confirmed to fit within 30 days of retrieval. The block stays until that is resolved. Anthropic's privacy policy: <a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a>.</p>
+<p>The owner uses Claude Code, an AI assistant from Anthropic, to plan research and write reports. Claude Code runs on the owner's computer, but its model runs on Anthropic's servers, so anything Claude reads is sent to Anthropic. <strong>Between 24 November and 6 December 2026, Claude read raw API data (statistics, titles and channel names) from some studies</strong>, with model training disabled. On 6 December 2026 we blocked this in the tool's code, because Anthropic has not confirmed that its copies are deleted within 30 days of the original retrieval from YouTube; its support told us, provisionally, that they are deleted within 30 days of receipt. Local transcripts of those sessions are deleted automatically after 25 days. The block stays until the retention question is resolved. Anthropic's privacy policy: <a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a>.</p>
 
 <h2>Deletion requests and contact</h2>
 <p>If you are a YouTube creator and want any data about your channel deleted from this tool, open an issue in the <a href="https://github.com/lampshotls-wq/lampshotls-wq.github.io/issues">GitHub repository that hosts this site</a>. We delete it within 7 days. This does not affect data held by YouTube.</p>

@@ -11,12 +11,12 @@
 <nav class="meta"><a href="./">Home</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></nav>
 <h1>Opportunity Intelligence</h1>
 <p class="meta">Internal research tool · not a public service · single user</p>
-<p>Opportunity Intelligence is an internal market-research tool. Its owner uses it to decide which topics, formats and languages are worth testing before starting a new YouTube channel. It runs on the owner's own computer. It has no external users, no accounts, no ads and no cookies.</p>
+<p>Opportunity Intelligence is an internal market-research tool. Its owner uses it to decide which topics, formats and languages are worth testing before starting a new YouTube channel. The program runs on the owner's own computer; the owner also uses Claude Code, an AI assistant whose model runs on Anthropic's servers (see the <a href="privacy.html">Privacy Policy</a>). It has no external users, no accounts, no ads and no cookies.</p>
 <h2>What it does</h2>
 <ul>
 <li>Reads <strong>public</strong> data about videos and channels with the YouTube Data API v3 (search, videos, channels, playlist items), using an API key. No OAuth, no private or user data, no uploads, no comments.</li>
-<li>Shows the original values with the date they were retrieved, and deletes them automatically within 30 days.</li>
-<li>Combines them with non-YouTube sources (Wikimedia page views, public reports) to write market conclusions.</li>
+<li>Shows the original values with the date they were retrieved. Each record expires 30 days after retrieval and is then deleted automatically (exceptions are explained in the <a href="privacy.html">Privacy Policy</a>).</li>
+<li>Uses non-YouTube sources (Wikimedia page views, public reports) separately, with their origin stated. YouTube data is never merged with them into datasets or metrics.</li>
 <li>Limits its own quota use: a fixed budget per study approved by the owner, and at most 90 search requests per day.</li>
 </ul>
 <h2>Derived metrics</h2>
